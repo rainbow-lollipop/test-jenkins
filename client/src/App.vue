@@ -9,7 +9,7 @@ const count = ref(0);
 		<section class="card">
 			<p class="eyebrow">Vue 3 + Vite + Jenkins</p>
 			<h1>项目已准备好</h1>
-			<p class="description">这是一个用于验证 Jenkins 自动构建流程的最小 Vue 3 项目。xixi</p>
+			<p class="description">这是一个用于验证 Jenkins 自动构建流程的最小 Vue 3 项目。</p>
 
 			<button
 				type="button"

@@ -24,6 +24,7 @@ services:                                      # 容器
     volumes:                                   # 卷挂载路径
       - /Users/lym/my-workspace/dockerTest/docker/jenkins_home/:/var/jenkins_home     # 挂载到容器内的jenkins_home目录
       - /Users/lym/my-workspace/dockerTest/docker/compose:/usr/local/bin/docker-compose
+      - /Users/lym/my-workspace/dockerTest/docker/html:/html                          # 新增：挂载html目录用于部署产物
   
   docker_nginx_dev:                            # nginx-dev环境
     restart: always
